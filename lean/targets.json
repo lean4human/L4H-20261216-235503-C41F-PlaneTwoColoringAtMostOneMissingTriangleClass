@@ -9,5 +9,38 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-235503-C41F-PlaneTwoColoringAtMostOneMissingTriangleClass",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "9f25903323c599205f3ec414af1c6b082d4a54222c74c2e5831b06937f62242d",
+      "source": {
+        "revision": "c3d86723fd30194f9662dd9824f887c0f8be1be7",
+        "path": "README.md",
+        "sha256": "fcdd33c27b3e944c98b0b2d76739bf6d2b72b3a81e6e39e3b0ea3211ed40c67a",
+        "authors": [
+          "Paul Erdős",
+          "Ronald L. Graham",
+          "Peter Montgomery",
+          "Bruce L. Rothschild",
+          "Joel H. Spencer",
+          "Ernst G. Straus"
+        ],
+        "locator": "Erdős Problems, problem 173, main statement about monochromatic congruent copies. Paul Erdős, On Some Problems of Elementary and Combinatorial Geometry, Section 6, printed page 108, last paragraph before the references, the question beginning “Another problem is the following”. The historical question specifies an equilateral exception.",
+        "prior_credit": "Leslie E. Shader proved in 1976 that every right triangle has a monochromatic congruent copy under every two-coloring of the plane. Palomar version 1 records the Plasma AI project’s Lean proof of the full indexed proposition, registered by Jacob Parish."
+      },
+      "reading": {
+        "en": {
+          "statement": "Is it true that in every two-coloring of the real Euclidean plane $\\mathbb{R}^2$, all but at most one congruence class of nondegenerate triangles have a monochromatic representative? Equivalently, for a fixed coloring $c$, if two nondegenerate triangles $T_1$ and $T_2$ each have no monochromatic congruent copy anywhere in the plane, must $T_1$ and $T_2$ be congruent?",
+          "title": "Erdős Problem 173 on monochromatic congruent triangles in a two-colored plane",
+          "value": "The statement fixes the order of the quantifiers in the geometric Ramsey question. For each arbitrary coloring, it compares the congruence classes of missing triangles. Each triangle with a copy may use either color, and congruence preserves the side lengths."
+        },
+        "zh": {
+          "statement": "任意用两种颜色给实欧氏平面 $\\mathbb{R}^2$ 的点染色，是否至多有一个非退化三角形全等类没有单色代表？等价地，固定一种染色 $c$。如果非退化三角形 $T_1$ 和 $T_2$ 各自在平面上都没有单色全等副本，那么 $T_1$ 和 $T_2$ 是否一定全等？",
+          "title": "平面二染色中的单色全等三角形（埃尔德什第 173 题）",
+          "value": "这个命题明确了几何拉姆齐问题中的量词顺序。固定一种任意染色后，比较缺失的三角形所属的全等类。不同三角形的单色副本可以使用不同颜色，并且全等保留三条边的长度。"
+        }
+      }
+    }
+  }
 }
